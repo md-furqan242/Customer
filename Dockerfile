@@ -1,3 +1,4 @@
+############### SINGLE STAGE BUILD #########################
 # FROM maven:3.9.4-amazoncorretto-17
 # COPY /. /java/
 # RUN mvn -f /java/pom.xml clean install
